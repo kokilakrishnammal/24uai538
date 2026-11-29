@@ -1,1 +1,218 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WARDWATCH AI</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #061326;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #081a32;
+    border-bottom: 1px solid #123c60;
+}
+
+.logo {
+    color: #36d9ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+    linear-gradient(90deg, rgba(3,15,32,.95), rgba(3,15,32,.45)),
+    url("Image.png.webp") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #39dfff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 55px;
+    margin: 20px 0;
+    line-height: 1.15;
+}
+
+h1 span {
+    color: #38dfff;
+}
+
+.hero p {
+    color: #c5d8e8;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 28px;
+    background: #08bce8;
+    color: #001426;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 7px;
+}
+
+.modules {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.modules h2 {
+    color: #39dfff;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #102640;
+    border: 1px solid #145078;
+    padding: 28px 18px;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #39dfff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c5d8e8;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #081a32;
+    color: #9bb7ca;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✚ WARDWATCH AI</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#modules">Modules</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="tag">ARTIFICIAL INTELLIGENCE IN HEALTHCARE</div>
+
+        <h1>
+            Smart Care.<br>
+            <span>Healthier Tomorrow.</span>
+        </h1>
+
+        <p>
+            An AI-Based Smart Ward Monitoring System
+            designed to monitor patient health, predict
+            critical conditions and alert healthcare staff.
+        </p>
+
+        <a href="#modules" class="btn">Explore System</a>
+    </div>
+</section>
+
+<section class="modules" id="modules">
+    <h2>Our Smart Features</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>AI Risk Prediction</h3>
+            <p>Predict patient health risks using vital signs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Patient Monitoring</h3>
+            <p>Monitor heart rate, BP, SpO2 and temperature.</p>
+        </div>
+
+        <div class="card">
+            <h3>Emergency Alerts</h3>
+            <p>Identify critical readings and notify staff.</p>
+        </div>
+
+        <div class="card">
+            <h3>Medicine Reminder</h3>
+            <p>Support medication schedules and reminders.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer id="about">
+    WARDWATCH AI | AI-Based Ward Monitoring System<br>
+    Final Year B.Sc Artificial Intelligence Project
+</footer>
+
+</body>
+</html>
